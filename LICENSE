@@ -9,9 +9,36 @@ Copyright (c) 2026 aueoj. All rights reserved.
 1. 사용 허락
 
 누구나 모니테리어를 무료로 내려받아 개인적인 용도로 사용할 수 있습니다.
+사용할 수 있는 기능은 아래처럼 나뉩니다.
+
+- 무료: 방 스타일, 사물마다 폴더 연결하기, '내 사진으로 방 만들기'로 사진 방 1개
+- 출시 쿠폰: 쿠폰 코드를 앱에 넣으면 사진 방을 3개까지 만들 수 있습니다.
+  새 테마와 방 템플릿은 들어 있지 않습니다.
+- 모니테리어 플러스(유료): 구매 코드를 앱에 넣으면 사진 방을 개수 제한 없이
+  만들 수 있습니다. 새 테마나 방 템플릿이 나오면 추가 결제 없이 쓸 수 있습니다.
+
+새 테마와 방 템플릿은 실제로 제공될 때에 한해 쓸 수 있으며, 만든 사람은 제공 여부와
+시기를 약속하지 않습니다.
 
 
-2. 허락 없이 할 수 없는 것
+2. 구매 코드와 쿠폰 코드
+
+- 구매 코드는 구매한 본인만, 쿠폰 코드는 받은 본인만 쓸 수 있습니다.
+- 코드를 다른 사람에게 알려 주거나, 인터넷에 올리거나, 판매하거나, 대가를 받고
+  넘길 수 없습니다.
+- 쿠폰은 예고 없이 배포를 끝낼 수 있습니다. 끝나기 전에 앱에 넣은 쿠폰은 그 Mac에서
+  계속 쓸 수 있습니다. 소개 페이지의 '평생 무료'는 쿠폰을 넣은 뒤 추가 결제 없이
+  계속 쓸 수 있다는 뜻이며, 앱의 배포나 지원을 언제까지나 이어 간다는 약속은 아닙니다.
+- 새 Mac에서는 받은 코드를 다시 넣어 쓸 수 있습니다. 다만 쿠폰 코드는 배포가 끝난
+  뒤에는 새 Mac에서 다시 넣을 수 없고, 만든 사람이 따로 되살려 드리지도 않습니다.
+- 구매 코드가 들어가지 않으면 연락해 주세요. 래피드 주문 내역을 확인한 뒤 다시 쓸 수
+  있게 도와드립니다.
+- 환불과 청약철회는 소개 페이지의 환불 안내(https://moniterior.com/#refund)를
+  따릅니다. 결제를 취소하거나 환불받은 뒤에는 그 구매 코드로 플러스를 계속 쓸 권리가
+  없어집니다.
+
+
+3. 허락 없이 할 수 없는 것
 
 - 앱이나 그 일부를 복제해 다른 곳에 배포하거나 판매하는 것
 - 코드를 수정하거나 역설계하는 것(디컴파일과 난독화 해제를 포함합니다)
@@ -19,23 +46,25 @@ Copyright (c) 2026 aueoj. All rights reserved.
 - 모니테리어로 오인할 수 있는 이름이나 아이콘으로 비슷한 앱을 배포하는 것
 
 
-3. 사용자의 사진과 파일
+4. 사용자의 사진과 파일
 
 '내 사진으로 방 만들기'에 넣은 사진과 폴더 연결 정보는 사용자의 Mac 안에만 저장됩니다.
 이 사진의 권리는 사용자 또는 원래 권리자에게 있으며, 다른 사람의 저작물을 방으로 쓸 때의
 책임은 사용자에게 있습니다.
 
 모니테리어는 사용자의 파일을 외부로 보내지 않습니다. 인터넷 접속은 새 버전이 나왔는지
-GitHub에서 확인할 때만 사용합니다.
+GitHub에서 확인할 때만 사용합니다. 구매 코드와 쿠폰 코드도 인터넷 없이 Mac 안에서
+확인합니다. 자세한 내용은 개인정보 처리방침(https://moniterior.com/privacy.html)에
+있습니다.
 
 
-4. 보증의 제한
+5. 보증의 제한
 
 모니테리어는 있는 그대로 제공됩니다. 법이 허용하는 범위에서, 파일 이동이나 삭제로 생긴
 손해에 대해 만든 사람은 책임지지 않습니다. 중요한 파일은 미리 백업해 주세요.
 
 
-5. 함께 들어 있는 오픈소스
+6. 함께 들어 있는 오픈소스
 
 다음 구성 요소에는 이 약관이 아니라 각자의 라이선스가 적용됩니다.
 라이선스 원문은 앱 안의 Contents/Resources/licenses 폴더에 들어 있습니다.
@@ -46,12 +75,20 @@ GitHub에서 확인할 때만 사용합니다.
 
 
 문의: https://github.com/aueoj/moniterior/issues
+결제와 환불 문의: yoonseul_ha@naver.com
 
 
 ----------------------------------------------------------------------
 Summary in English
 
-Moniterior is free for personal use. All rights to its code, icon,
+Moniterior is free for personal use. The free version includes one photo
+room. A launch coupon unlocks up to three photo rooms. Moniterior Plus is
+a paid upgrade unlocked with a purchase code: unlimited photo rooms, plus
+new themes and room templates if and when they are released, with no
+promise of when. Purchase codes may only be used by the buyer and coupon
+codes by the person who received them. Codes may not be shared publicly,
+resold or transferred for value. Refunds follow the refund notice at
+https://moniterior.com/#refund. All rights to its code, icon,
 illustrations and website are reserved by aueoj. You may not copy,
 redistribute, sell, modify, reverse engineer (including decompiling or
 deobfuscating) or reuse any part of it without permission. It is provided
